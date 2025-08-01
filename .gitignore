@@ -1,0 +1,63 @@
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files, which are likely to contain sensitive data
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they are usually used for local development
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Local development files
+.env
+.env.local
+
+# Downloaded and generated files
+downloaded_*.txt
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Archive files created by Terraform
+*.zip
+
+# Lambda build artifacts
+lambdas/**/lambda*.zip
+
+# System Files
+.DS_Store
+Thumbs.db
