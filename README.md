@@ -1,5 +1,7 @@
 # Terragrunt AWS Infrastructure
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 This project uses Terragrunt to manage AWS infrastructure for both local development with LocalStack and production deployment.
 
 ## Project Structure
@@ -92,3 +94,7 @@ If you encounter any issues with the Terragrunt setup:
 2. Terragrunt only supports a single level of includes, not nested includes
 3. For local development, make sure LocalStack is running before applying
 4. Check that your AWS credentials are properly configured for production
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
