@@ -80,6 +80,10 @@ The `test_localstack.py` script will:
 
 This demonstrates the full pipeline working with LocalStack.
 
+## Infrastructure Diagram
+
+To visualize how the different AWS resources connect together, see the [infrastructure diagram](docs/infrastructure-diagram.md) that shows the data flow between S3 buckets, SQS queues, and Lambda functions.
+
 ## Troubleshooting
 
 If you encounter any issues with the Terragrunt setup:
