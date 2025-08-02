@@ -67,3 +67,4 @@ Thumbs.db
 
 # Terragrunt generated files
 provider_generated.tf
+/example.txt

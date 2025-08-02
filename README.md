@@ -218,8 +218,19 @@ This project includes a continuous integration and deployment pipeline that:
 1. Runs automated tests on every pull request
 2. Validates Terraform configurations
 3. Creates a plan for review on pull requests
-4. Applies changes to development environment on merge to main
-5. Allows manual promotion to production
+4. Applies changes to production environment on merge to main
+5. Allows manual triggering of production deployment
+
+### Workflows
+
+- **Pull Request Validation**: Validates infrastructure changes and posts plan summary as a PR comment
+- **Production Deployment**: Automatically deploys to production on merge to main branch
+
+The production deployment workflow includes:
+- Infrastructure validation
+- Terraform plan generation
+- Protected deployment to production environment
+- Slack notifications for deployment status
 
 See the [GitHub Actions workflows](.github/workflows) for implementation details.
 

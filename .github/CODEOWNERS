@@ -1,0 +1,13 @@
+# These owners will be the default owners for everything in the repo
+* @team-infrastructure
+
+# Infrastructure files should be reviewed by the infrastructure team
+/terragrunt/ @team-infrastructure
+/modules/ @team-infrastructure
+/environments/ @team-infrastructure
+
+# GitHub Actions workflows
+/.github/workflows/ @team-devops
+
+# Utility scripts
+/utilities/ @team-devops
