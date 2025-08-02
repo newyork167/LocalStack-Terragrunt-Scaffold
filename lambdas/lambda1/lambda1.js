@@ -31,18 +31,19 @@ const getQueueUrl = () => {
 
 exports.handler = async (event) => {
     console.log("Lambda 1 received event:", JSON.stringify(event, null, 2));
-    
+
     try {
         // Extract filename from S3 SQS event
         for (const record of event.Records) {
             // Parse the SQS message body which contains the S3 event
             const s3Event = JSON.parse(record.body);
-            
+            console.log("S3 event:", JSON.stringify(s3Event, null, 2));
+
             // Extract filename from S3 event records
             for (const s3Record of s3Event.Records) {
                 const filename = s3Record.s3.object.key;
                 console.log("Processing filename:", filename);
-                
+
                 // Push filename to queue2
                 const command = new SendMessageCommand({
                     QueueUrl: getQueueUrl(),
@@ -53,12 +54,12 @@ exports.handler = async (event) => {
                         environment: isLocalStack ? 'development' : 'production'
                     })
                 });
-                
+
                 await sqs.send(command);
                 console.log(`Successfully sent filename ${filename} to queue2 (${isLocalStack ? 'LocalStack' : 'AWS'})`);
             }
         }
-        
+
         return {
             statusCode: 200,
             body: JSON.stringify('Successfully processed S3 event and sent to queue2'),

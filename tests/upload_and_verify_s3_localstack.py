@@ -4,7 +4,7 @@ import os
 # === Config ===
 localstack_endpoint = "http://localhost:4566"
 aws_region = "us-east-1"
-bucket_name = "bucket-1"
+bucket_name = "bucket-1-local"
 file_path = "example.txt"  # Local file to upload
 key_name = os.path.basename(file_path)  # S3 object key
 download_path = "downloaded_" + key_name  # Path to save downloaded file

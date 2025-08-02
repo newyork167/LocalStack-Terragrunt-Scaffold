@@ -52,7 +52,7 @@ data "archive_file" "lambda3" {
 
 resource "aws_lambda_function" "lambda1" {
   function_name = "lambda1"
-  role          = aws_iam_role.lambda_exec.arn
+  role          = aws_iam_role_policy.lambda_exec.arn
   handler       = "lambda1.handler"
   runtime       = "nodejs18.x"
   filename      = data.archive_file.lambda1.output_path
